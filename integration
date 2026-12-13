@@ -1768,6 +1768,7 @@
   "Elwinmage/ha-reeftank-component",
   "Elwinmage/ha-usr-r16-component",
   "Elwinmage/ha-vson-component",
+  "ElYoM/edifier-connex-ha",
   "eman/ha_nwp500",
   "eman/homeassistant-quilt-hp",
   "eman/tariffkit",
